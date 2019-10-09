@@ -1,4 +1,4 @@
-Welcome to the CasualGameProduction wiki!
+Welcome to the Railroad Surgeon wiki!
 
 Team:
 Daniel Antezana,
